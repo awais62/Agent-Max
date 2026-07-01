@@ -1,0 +1,11 @@
+.env
+agent_config.yaml
+uploads/
+__pycache__/
+*.pyc
+.venv/
+.deps/
+.uv/
+*.egg-info/
+dist/
+.pytest_cache/
